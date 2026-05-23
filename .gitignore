@@ -1,4 +1,5 @@
 venv/
+sudo_rm_rf/
 __pycache__/
 *.pyc
 *.pth
@@ -6,3 +7,6 @@ __pycache__/
 *.wav
 *.onnx
 .ipynb_checkpoints/
+sudo_rm_rf/
+*.data
+*.onnx.data
